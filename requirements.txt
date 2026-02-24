@@ -1,0 +1,5 @@
+streamlit
+fastmcp
+chromadb
+fastembed
+google-adk

@@ -1,0 +1,5 @@
+{
+    "BACKEND_URL": "http://localhost:8080/mcp",
+    "FRONTEND_URL": "http://localhost:8501",
+    "MODEL_NAME": "BAAI/bge-small-en-v1.5"
+}
